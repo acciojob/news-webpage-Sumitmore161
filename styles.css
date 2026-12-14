@@ -1,1 +1,80 @@
 /*  your css code here. If applicable */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.header {
+    background-color: #011e29;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Three columns side by side, each only as tall as its content */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.latest-news-section,
+.main-article-section,
+.pictorial-news-section {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.latest-news-section {
+    width: 24.3%;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.latest-news-section ul {
+    padding-left: 46px;
+}
+
+.main-article-section {
+    width: 44.3%;
+}
+
+.pictorial-news-section {
+    width: 24.3%;
+}
+
+.pictorial-news-section img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    aspect-ratio: 550 / 309;
+    margin: 14px auto 0;
+}
+
+.pictorial-news-section h3 + img {
+    margin-top: 26px;
+}
+
+/* Stack the columns on small screens */
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .latest-news-section,
+    .main-article-section,
+    .pictorial-news-section {
+        width: 100%;
+    }
+}
